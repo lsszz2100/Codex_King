@@ -54,6 +54,11 @@ codex --version
 
 ```bash
 # 도움말도 한번 봐두세요
+
+> **2026년 11월 기준 추가** — 2026년 11월 24일 기준 최신 안정 버전은 0.172.0입니다. 기본 모델은 v0.169.1부터 GPT-6.2 Sol로 바뀌었습니다. 설치 후 `codex --version`으로 확인하고, 모델 관련 변경은 103·106절을 참고하세요.
+>
+> 참고한 공식 문서: ChatGPT & Codex Changelog https://learn.chatgpt.com/docs/changelog
+
 codex --help
 ```
 
