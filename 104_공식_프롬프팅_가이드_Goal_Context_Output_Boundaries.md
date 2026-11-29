@@ -113,4 +113,4 @@ Codex가 이미 작업 중일 때 메시지를 보낼 수 있습니다.
 - OpenAI API — Prompt engineering: https://developers.openai.com/api/docs/guides/prompt-engineering
 - OpenAI API — Prompting: https://developers.openai.com/api/docs/guides/prompting
 - OpenAI Cookbook — ChatGPT prompt guide: https://developers.openai.com/cookbook/examples/chatgpt/chatgpt_prompt_guide/chatgpt_prompt_guide
-- ChatGPT Learn — Codex Manual: https://learn.chatgpt.com/docs/codex-manual
+- ChatGPT Learn — Codex CLI 문서: https://learn.chatgpt.com/docs/codex/cli

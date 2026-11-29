@@ -72,4 +72,4 @@ codex mcp list
 - ChatGPT & Codex Changelog (2026년 11월): https://learn.chatgpt.com/docs/changelog
 - Codex CLI 변경 이력(커뮤니티 정리): https://theloop.sh/codex-cli/changes
 - Codex CLI 가이드(2026-11-25 기준): https://blakecrosley.com/guides/codex
-- ChatGPT Learn — Codex Manual: https://learn.chatgpt.com/docs/codex-manual
+- ChatGPT Learn — Codex CLI 문서: https://learn.chatgpt.com/docs/codex/cli
