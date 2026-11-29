@@ -16,6 +16,12 @@ powershell -ExecutionPolicy ByPass -c "irm https://chatgpt.com/codex/install.ps1
 
 이 한 줄이 알아서 최신 버전을 받아 설치합니다.
 
+설치가 끝나면 터미널을 새로 열고 버전과 명령 목록을 확인합니다. 아래는 실제 터미널에서 `codex --version`과 `codex --help`를 실행한 결과입니다.
+
+![Codex CLI 설치 확인 — 버전과 서브커맨드](https://cdn.jsdelivr.net/gh/lsszz2100/Codex_King@main/assets/ss-02-codex-version-help.png)
+
+*codex-cli 0.172.0 기준 실행 화면입니다. `exec`, `review`, `login`, `mcp`, `plugin` 등 이 책에서 다룰 서브커맨드가 한눈에 보입니다.*
+
 ### 방법 2: 패키지 매니저
 
 이미 개발 도구가 깔려 있다면 이 방법도 좋습니다.

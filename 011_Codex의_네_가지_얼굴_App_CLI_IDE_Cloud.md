@@ -23,6 +23,12 @@ codex
 
 > 왜 CLI로 배우나? CLI를 이해하면 나머지 셋(App·IDE·Cloud)은 자연스럽게 따라옵니다. 가장 투명하게 동작을 보여 주기 때문입니다.
 
+공식 문서도 Codex CLI를 “터미널을 벗어나지 않고 코드를 읽고, 고치고, 실행하는 도구”로 소개합니다. 책 전체에서 다룰 화면이 어떤 모습인지 먼저 봐 둡니다.
+
+![OpenAI Codex CLI 공식 문서](https://cdn.jsdelivr.net/gh/lsszz2100/Codex_King@main/assets/ss-01-codex-cli-docs.png)
+
+*Codex CLI 문서 첫 화면입니다. 설치와 CLI 레퍼런스로 바로 이동할 수 있고, 아래에는 실제 TUI 화면 예시가 함께 나옵니다.*
+
 ### 2) App — 데스크톱 앱의 Codex
 
 ```bash

@@ -8,6 +8,12 @@
 codex mcp add <서버이름> -- <실행명령>
 ```
 
+명령 체계는 `list`, `get`, `add`, `remove`, `login`, `logout`으로 나뉩니다. 등록된 서버를 확인하려면 `codex mcp list`, 지우려면 `codex mcp remove`를 쏘니다.
+
+![`codex mcp` 서브커맨드 목록](https://cdn.jsdelivr.net/gh/lsszz2100/Codex_King@main/assets/ss-03-codex-mcp-help.png)
+
+*`codex mcp --help` 실행 화면입니다. 서버 생명주기를 관리하는 명령이 모두 여기에 모여 있습니다.*
+
 예시 — Context7(라이브러리 문서) 서버 추가:
 
 ```bash

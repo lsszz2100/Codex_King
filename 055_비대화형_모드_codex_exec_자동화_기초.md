@@ -6,6 +6,12 @@
 
 한 번의 명령으로 Codex에 작업을 시키고, 대화 화면 없이 결과를 받는 모드입니다. 스크립트·CI·정기 작업에 적합합니다.
 
+기존 세션을 이어받는 `resume`, 갈래를 나누는 `fork`, 커밋 전 검사에 쓰는 `review`가 함께 제공됩니다.
+
+![`codex exec` 옵션과 서브커맨드](https://cdn.jsdelivr.net/gh/lsszz2100/Codex_King@main/assets/ss-04-codex-exec-help.png)
+
+*`codex exec --help` 실행 화면입니다. 프롬프트를 인자로 주거나 표준입력으로 넣을 수 있고, `--last`로 최근 세션을 이어받습니다.*
+
 ```bash
 codex exec "이 프로젝트의 모든 함수에 docstring을 추가해줘"
 ```
