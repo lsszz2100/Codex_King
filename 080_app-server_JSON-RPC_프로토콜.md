@@ -1,5 +1,3 @@
-## 080. app-server JSON-RPC 프로토콜
-
 SDK·IDE 확장·데스크톱 앱은 모두 같은 곳에 연결됩니다 — app-server. 이 절에서 그 통합 진입점을 이해합니다.
 
 ### app-server란

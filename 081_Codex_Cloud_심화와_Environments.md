@@ -1,5 +1,3 @@
-## 081. Codex Cloud 심화와 Environments
-
 011번에서 본 Cloud를 깊이 다룹니다. 장시간·병렬·팀 작업에서 클라우드는 강력한 무기입니다.
 
 ### Codex Cloud란

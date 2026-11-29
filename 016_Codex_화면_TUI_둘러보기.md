@@ -1,5 +1,3 @@
-## 016. Codex 화면(TUI) 둘러보기
-
 Codex를 실행하면 나오는 터미널 화면을 TUI(Text User Interface)라고 합니다. 구석구석 알아두면 훨씬 편합니다.
 
 ### 화면 구성 한눈에

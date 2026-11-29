@@ -1,5 +1,3 @@
-## 061. Codex 아키텍처 큰 그림 (Rust 모노레포)
-
 ```mermaid
 flowchart TB
     UI["UI: CLI/App/IDE/Cloud"] <--> Core["코어 엔진 (Rust)"]

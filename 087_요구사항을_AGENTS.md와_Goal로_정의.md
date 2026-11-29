@@ -1,5 +1,3 @@
-## 087. 요구사항을 AGENTS.md와 Goal로 정의
-
 좋은 결과는 좋은 요구사항에서 나옵니다. 이 절에서 TaskFlow의 요구사항을 AGENTS.md(항상 지킬 규칙)와 Goal(달성할 목표)로 정리합니다.
 
 ### 1단계: AGENTS.md 보강

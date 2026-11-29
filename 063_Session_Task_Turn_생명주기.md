@@ -1,5 +1,3 @@
-## 063. Session > Task > Turn 생명주기
-
 ```mermaid
 flowchart TB
     S["Session"] --> T["Task"]

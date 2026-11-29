@@ -1,5 +1,3 @@
-## 074. Hooks 9대 이벤트와 활용 패턴
-
 ```mermaid
 flowchart LR
     A["SessionStart"] --> B["UserPrompt"] --> C["PreToolUse"] --> D["PostToolUse"] --> E["Stop"]

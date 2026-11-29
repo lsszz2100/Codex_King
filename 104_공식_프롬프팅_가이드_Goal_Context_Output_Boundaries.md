@@ -1,5 +1,3 @@
-## 104. 공식 프롬프팅 가이드 — Goal · Context · Output · Boundaries
-
 > **OpenAI가 공식 문서에서 제시하는 프롬프트의 네 칸을 Codex 작업에 맞게 옮깁니다.**
 
 ---

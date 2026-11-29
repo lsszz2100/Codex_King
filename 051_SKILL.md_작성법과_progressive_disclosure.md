@@ -1,5 +1,3 @@
-## 051. SKILL.md 작성법과 progressive disclosure
-
 스킬의 심장은 `SKILL.md` 파일입니다. 이 절에서 그 구조와 잘 쓰는 법을 익힙니다.
 
 ### 최소 구조

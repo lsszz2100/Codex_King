@@ -1,5 +1,3 @@
-## 062. 코어 프로토콜 — SQ/EQ 큐 모델
-
 ```mermaid
 flowchart LR
     UI["UI"] -->|"SQ 제출 큐"| Engine["엔진"]

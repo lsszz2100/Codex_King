@@ -1,5 +1,3 @@
-## 065. 컨텍스트 압축(compaction)의 원리
-
 ```mermaid
 flowchart LR
     Long["길어진 대화"] --> Comp["압축(요약)"] --> Hand["인수인계 요약"] --> Next["다음 LLM 컨텍스트"]

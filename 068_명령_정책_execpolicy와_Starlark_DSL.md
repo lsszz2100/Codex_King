@@ -1,5 +1,3 @@
-## 068. 명령 정책 execpolicy와 Starlark DSL
-
 19번에서 "안전한 명령은 자동 허용, 위험한 건 승인"이라고 했습니다. 그 판단을 내리는 게 execpolicy 입니다. 샌드박스와는 다른 계층의 안전장치입니다.
 
 ### execpolicy란

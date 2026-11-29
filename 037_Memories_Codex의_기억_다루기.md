@@ -1,5 +1,3 @@
-## 037. Memories — Codex의 기억 다루기
-
 AGENTS.md가 "명시적으로 적은 규칙"이라면, Memories는 Codex가 작업하며 스스로 쌓는 기억입니다. 어제의 맥락을 오늘로 가져옵니다.
 
 ### Memories란

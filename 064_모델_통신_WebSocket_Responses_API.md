@@ -1,5 +1,3 @@
-## 064. 모델 통신 — WebSocket Responses API
-
 Codex 엔진이 GPT-5.6과 실제로 어떻게 대화하는지 봅니다. 여기엔 성능을 위한 영리한 설계가 숨어 있습니다.
 
 ### Responses API

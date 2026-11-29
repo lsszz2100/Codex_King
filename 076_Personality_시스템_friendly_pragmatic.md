@@ -1,5 +1,3 @@
-## 076. Personality 시스템 (friendly / pragmatic)
-
 Codex의 말투와 태도는 고를 수 있습니다. 같은 능력이라도 "따뜻한 동료"처럼, 또는 "효율적인 엔지니어"처럼 응답하게 만들 수 있죠. 이를 Personality라고 합니다.
 
 ### Personality란
