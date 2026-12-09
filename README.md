@@ -14,12 +14,14 @@ AI 에이전트와 함께하는 바이브 코딩 — 코드 한 줄부터 1인 S
 
 ## 목차 미리보기
 
-- 013. Codex CLI 설치하기 (Mac / Linux / Windows)
-- 031. 설정 파일 config.toml 이해하기
-- 047. MCP란 무엇인가 — 도구 확장의 표준
-- 071. 서브에이전트 오케스트레이션
-- 086. 프로젝트 기획 — AI 할일 SaaS TaskFlow
-- 099. 트러블슈팅 FAQ
+- 013 — Codex CLI 설치하기 (Mac / Linux / Windows)
+- 031 — 설정 파일 config.toml 이해하기
+- 047 — MCP란 무엇인가 — 도구 확장의 표준
+- 071 — 서브에이전트 오케스트레이션
+- 086 — 프로젝트 기획 — AI 할일 SaaS TaskFlow
+- 099 — 트러블슈팅 FAQ
+
+---
 
 
 ![책 표지](https://cdn.jsdelivr.net/gh/lsszz2100/Codex_King@main/assets/cover.png)
