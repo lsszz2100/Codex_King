@@ -2,6 +2,26 @@
 
 AI 에이전트와 함께하는 바이브 코딩 — 코드 한 줄부터 1인 SaaS까지
 
+## 이 책에서 얻는 것 세 줄
+
+- GPT-5.6·GPT-6.2 세대 모델과 Codex CLI 0.172를 설치해 첫 코드부터 첫 프로젝트까지 완주합니다.
+- AGENTS.md, config.toml, 샌드박스, 승인 정책, MCP, Skills, Hooks, SDK의 실무 설정값을 얻습니다.
+- AI 할일 SaaS TaskFlow를 기획·구축·배포·회고까지 한 번 통과하며 1인 개발의 전체 흐름을 익힙니다.
+
+대상 독자: 터미널이 처음인 입문자부터 Codex 설정과 MCP, SDK를 제대로 쓰려는 실무 개발자.
+
+전자책(PDF·EPUB) 구매: [구매 페이지 열기](https://wikidocs.net/buy/ebook/20375), 9,000원
+
+## 목차 미리보기
+
+- 013. Codex CLI 설치하기 (Mac / Linux / Windows)
+- 031. 설정 파일 config.toml 이해하기
+- 047. MCP란 무엇인가 — 도구 확장의 표준
+- 071. 서브에이전트 오케스트레이션
+- 086. 프로젝트 기획 — AI 할일 SaaS TaskFlow
+- 099. 트러블슈팅 FAQ
+
+
 ![책 표지](https://cdn.jsdelivr.net/gh/lsszz2100/Codex_King@main/assets/cover.png)
 
 지은이: AI_Innovation_Studio

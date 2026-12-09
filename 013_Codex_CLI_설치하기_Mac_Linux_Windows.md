@@ -87,3 +87,11 @@ Windows에서 스크립트 실행이 막힘
 - 안 되면 터미널 재시작부터
 
 설치를 마쳤으니, 다음 절에서 로그인하고 첫 실행을 해봅시다.
+
+## 다음에 읽으면 좋은 책
+
+- [n8n AI 자동화 가이드](https://wikidocs.net/book/19485) — Codex로 만든 결과를 구글 시트·슬랙·텔레그램으로 매일 자동 발송하게 만듭니다
+- [Claude 기초부터 고급까지 100](https://wikidocs.net/book/19729) — 다른 AI 코딩 도구의 설정과 MCP, Hooks를 같은 흐름으로 비교해 익힙니다
+- [Claude Architect 자격증 준비 가이드](https://wikidocs.net/book/19518) — 에이전트 아키텍처와 도구 설계를 시험 기준으로 정리합니다
+- [말로 만드는 안드로이드 앱](https://wikidocs.net/book/22421) — 만든 코드를 설치 파일과 AAB로 묶어 스토어까지 올리는 절차
+
