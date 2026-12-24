@@ -12,7 +12,7 @@ AI 에이전트와 함께하는 바이브 코딩 — 코드 한 줄부터 1인 S
 
 대상 독자: 터미널이 처음인 입문자부터 Codex 설정과 MCP, SDK를 제대로 쓰려는 실무 개발자.
 
-전자책(PDF·EPUB) 구매: [구매 페이지 열기](https://wikidocs.net/buy/ebook/20375), 9,000원전자책(PDF·EPUB) 구매: [위키독스](https://wikidocs.net/buy/ebook/20375) 9,000원 · [예스24](https://www.yes24.com/product/goods/203153843) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013911921)
+전자책(PDF·EPUB) 구매: [위키독스](https://wikidocs.net/buy/ebook/20375) 9,000원 · [예스24](https://www.yes24.com/product/goods/203153843) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013911921)
 
 ## 목차 미리보기
 

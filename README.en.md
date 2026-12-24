@@ -14,7 +14,7 @@ Vibe coding with an AI agent — from your first line of code to a one-person Sa
 
 **Who it is for:** complete beginners opening a terminal for the first time, and working developers who want to use Codex configuration, MCP and the SDK properly.
 
-**Ebook (PDF · EPUB):** [Buy page](https://wikidocs.net/buy/ebook/20375), ₩9,000**Ebook (PDF · EPUB):** [WikiDocs](https://wikidocs.net/buy/ebook/20375) ₩9,000 · [Yes24](https://www.yes24.com/product/goods/203153843) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013911921)
+**Ebook (PDF · EPUB):** [WikiDocs](https://wikidocs.net/buy/ebook/20375) ₩9,000 · [Yes24](https://www.yes24.com/product/goods/203153843) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013911921)
 
 > **Language note** — the 100 lessons are written in Korean. The full text is free to read on WikiDocs ([book/20375](https://wikidocs.net/book/20375)); this README is the English introduction.
 
