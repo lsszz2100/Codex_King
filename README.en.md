@@ -4,6 +4,8 @@
 
 Vibe coding with an AI agent — from your first line of code to a one-person SaaS
 
+[![GitHub stars](https://img.shields.io/github/stars/lsszz2100/Codex_King?style=social)](https://github.com/lsszz2100/Codex_King/stargazers) [![GitHub forks](https://img.shields.io/github/forks/lsszz2100/Codex_King?style=social)](https://github.com/lsszz2100/Codex_King/forks)
+
 ![Book cover](https://cdn.jsdelivr.net/gh/lsszz2100/Codex_King@main/assets/cover.png)
 
 ## What you get in three lines
@@ -121,3 +123,7 @@ Typos and improvement suggestions are always welcome.
 GitHub: https://github.com/lsszz2100/Codex_King
 
 © 2026 AI_Innovation_Studio. The example code in this book is free to use. See [LICENSE](LICENSE) for the full license text.
+
+---
+
+⭐ If this book helps you, please **[star the repository](https://github.com/lsszz2100/Codex_King/stargazers)**. Typos and suggestions are welcome in [Issues](https://github.com/lsszz2100/Codex_King/issues).

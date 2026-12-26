@@ -4,6 +4,8 @@
 
 AI 에이전트와 함께하는 바이브 코딩 — 코드 한 줄부터 1인 SaaS까지
 
+[![GitHub stars](https://img.shields.io/github/stars/lsszz2100/Codex_King?style=social)](https://github.com/lsszz2100/Codex_King/stargazers) [![GitHub forks](https://img.shields.io/github/forks/lsszz2100/Codex_King?style=social)](https://github.com/lsszz2100/Codex_King/forks)
+
 ## 이 책에서 얻는 것 세 줄
 
 - GPT-5.6·GPT-6.2 세대 모델과 Codex CLI 0.172를 설치해 첫 코드부터 첫 프로젝트까지 완주합니다.
@@ -123,3 +125,7 @@ Part 5. 부록과 마무리 — 096~100절, 난이도 레퍼런스. 슬래시 �
 GitHub: https://github.com/lsszz2100/Codex_King
 
 © 2026 AI_Innovation_Studio. 본 교재의 예제 코드는 자유롭게 사용할 수 있습니다. 라이선스 전문은 [LICENSE](LICENSE)를 참고하세요.
+
+---
+
+⭐ 이 교재가 도움이 되었다면 저장소에 **[Star](https://github.com/lsszz2100/Codex_King/stargazers)** 를 눌러 주세요. 오탈자·개선 제안은 [Issues](https://github.com/lsszz2100/Codex_King/issues)로 남겨 주세요.
