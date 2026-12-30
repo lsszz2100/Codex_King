@@ -16,6 +16,14 @@ AI 에이전트와 함께하는 바이브 코딩 — 코드 한 줄부터 1인 S
 
 전자책(PDF·EPUB) 구매: [위키독스](https://wikidocs.net/buy/ebook/20375) 9,000원 · [예스24](https://www.yes24.com/product/goods/203153843) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013911921)
 
+## ⚡ 빠른 시작
+
+1. **무료로 본문 읽기** — [위키독스 book/20375](https://wikidocs.net/book/20375)에서 100개 절 전체를 무료로 읽습니다. 이 저장소의 본문과 같은 내용입니다.
+2. **목차 잡기** — [000_전체_목차.md](000_전체_목차.md)를 펼쳐 두고 읽습니다.
+3. **처음이면** — [001번 머리말](001_머리말_왜_지금_GPT와_Codex인가.md) → [004번 용어 사전](004_꼭_알아야_할_용어_사전.md) → 005번부터 차례대로.
+4. **바로 만들고 싶다면** — [013번 Codex CLI 설치](013_Codex_CLI_설치하기_Mac_Linux_Windows.md) → [086번 프로젝트(TaskFlow)](086_프로젝트_기획_AI_할일_SaaS_TaskFlow.md)로 가고, 막히는 개념은 Part 2·3에서 찾습니다.
+5. **준비물** — 터미널이 있는 PC(Mac·Linux·Windows), OpenAI 계정과 Codex 요금제(012번 절 참고).
+
 ## 목차 미리보기
 
 - 013 — Codex CLI 설치하기 (Mac / Linux / Windows)
