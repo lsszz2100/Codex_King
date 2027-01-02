@@ -1,10 +1,22 @@
-# GPT & Codex 기초부터 고급까지 100
+<div align="center">
 
-**한국어** · [English](README.en.md)
+# GPT & Codex: From Beginner to Advanced in 100 Lessons
 
-AI 에이전트와 함께하는 바이브 코딩 — 코드 한 줄부터 1인 SaaS까지
+**A free 100-lesson hands-on guide to vibe coding with an AI agent — from your first line of code to a one-person SaaS.**
+GPT-5.6 / GPT-6.2 models · Codex CLI 0.172 · `AGENTS.md` · `config.toml` · sandboxes · MCP · Skills · Hooks · SDK · TaskFlow project.
 
 [![GitHub stars](https://img.shields.io/github/stars/lsszz2100/Codex_King?style=social)](https://github.com/lsszz2100/Codex_King/stargazers) [![GitHub forks](https://img.shields.io/github/forks/lsszz2100/Codex_King?style=social)](https://github.com/lsszz2100/Codex_King/forks)
+
+[**📖 Read all 100 lessons free →**](https://wikidocs.net/book/20375) &nbsp;·&nbsp; [**📚 Full table of contents**](000_전체_목차.md) &nbsp;·&nbsp; [English introduction](README.en.md)
+
+<img src="https://cdn.jsdelivr.net/gh/lsszz2100/Codex_King@main/assets/cover.png" alt="GPT &amp; Codex: From Beginner to Advanced in 100 Lessons — cover" width="360">
+
+</div>
+
+> **한국어** — 아래는 한국어 본문입니다. 영어 소개는 [README.en.md](README.en.md)를 보세요.
+> 이 책은 위키독스 [book/20375](https://wikidocs.net/book/20375)에서 100개 절 전체를 무료로 읽을 수 있습니다.
+
+AI 에이전트와 함께하는 바이브 코딩 — 코드 한 줄부터 1인 SaaS까지
 
 ## 이 책에서 얻는 것 세 줄
 

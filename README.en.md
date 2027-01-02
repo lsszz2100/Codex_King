@@ -16,6 +16,14 @@ Vibe coding with an AI agent — from your first line of code to a one-person Sa
 
 **Who it is for:** complete beginners opening a terminal for the first time, and working developers who want to use Codex configuration, MCP and the SDK properly.
 
+## Quick Start
+
+1. **Read the lessons free** — [WikiDocs book/20375](https://wikidocs.net/book/20375) has all 100 lessons; the Markdown files in this repository are the same text.
+2. **Open the full table of contents** — [000_전체_목차.md](000_전체_목차.md).
+3. **New to a terminal?** Start at [001 — Preface](001_머리말_왜_지금_GPT와_Codex인가.md) → [004 — Glossary](004_꼭_알아야_할_용어_사전.md) → lesson 005 onward.
+4. **Want to build now?** [013 — Install Codex CLI](013_Codex_CLI_설치하기_Mac_Linux_Windows.md) → [086 — TaskFlow project](086_프로젝트_기획_AI_할일_SaaS_TaskFlow.md); look up blocking concepts in Part 2–3.
+5. **Prerequisites** — a PC with a terminal (Mac · Linux · Windows), an OpenAI account and a Codex plan (see lesson 012).
+
 **Ebook (PDF · EPUB):** [WikiDocs](https://wikidocs.net/buy/ebook/20375) ₩9,000 · [Yes24](https://www.yes24.com/product/goods/203153843) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013911921)
 
 > **Language note** — the 100 lessons are written in Korean. The full text is free to read on WikiDocs ([book/20375](https://wikidocs.net/book/20375)); this README is the English introduction.
